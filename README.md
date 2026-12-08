@@ -2,7 +2,7 @@
   <img width="600" alt="MoneyDrop" src="https://github.com/user-attachments/assets/c92847ac-a83e-402c-b6f0-4223c8a24e36">
 </p>
 
-<h1 align="center">CounterStrikeSharp - MoneyDrop Plugin</h1>
+<h1 align="center">CounterStrikeSharp - CS2 MoneyDrop Plugin</h1>
 
 <p align="center">
   Players can drop and collect money like weapons on death and while alive.
